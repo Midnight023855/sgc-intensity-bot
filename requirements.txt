@@ -1,1 +1,2 @@
-# Add only pinned, reviewed dependencies when the modules are implemented.
+# PNG rendering for renderer.py
+matplotlib==3.10.7
